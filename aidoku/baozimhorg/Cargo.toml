@@ -1,0 +1,17 @@
+[package]
+name = "mangadock-baozimhorg"
+version = "0.2.0"
+edition = "2024"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+aidoku = { git = "https://github.com/Aidoku/aidoku-rs", rev = "ae6485e3c14ecd1fd5497d170eae884c68d04a87" }
+baozimhorg-parse = { path = "parse" }
+
+[profile.release]
+opt-level = "z"
+lto = true
+strip = true

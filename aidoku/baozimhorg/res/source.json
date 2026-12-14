@@ -1,0 +1,24 @@
+{
+  "info": {
+    "id": "zh.mangadockbaozimhorg",
+    "name": "包子漫画.org",
+    "version": 2,
+    "url": "https://baozimh.org",
+    "contentRating": 0,
+    "languages": ["zh"]
+  },
+  "listings": [
+    {
+      "id": "popular",
+      "name": "热门"
+    },
+    {
+      "id": "latest",
+      "name": "最近更新"
+    }
+  ],
+  "config": {
+    "supportsTagSearch": false,
+    "maximumParallelRequests": 4
+  }
+}

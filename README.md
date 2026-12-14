@@ -48,6 +48,8 @@ https://raw.githubusercontent.com/dddinmx/MangaDock-extensions/main/aidoku/index
 
 **Aidoku 包子漫画.app v3** 使用同一套解析。刷新 [Aidoku 源列表](aidoku/index.json)即可更新，也可[下载 v3 安装包](https://raw.githubusercontent.com/dddinmx/MangaDock-extensions/main/aidoku/sources/zh.mangadockbaozimhapp-v3.aix)。
 
+**Aidoku 包子漫画.org v2** 修复了详情页封面空白。旧版用选择器 `og:image` 找封面，冒号会被当成伪类，匹配失败后详情页只剩灰块。作品名和章节不受影响。刷新 [Aidoku 源列表](aidoku/index.json)即可更新，也可[下载 v2 安装包](https://raw.githubusercontent.com/dddinmx/MangaDock-extensions/main/aidoku/sources/zh.mangadockbaozimhorg-v2.aix)。
+
 ## 客户端兼容
 
 | 阅读器 | 适用范围 |
