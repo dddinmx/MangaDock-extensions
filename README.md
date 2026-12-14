@@ -46,6 +46,8 @@ https://raw.githubusercontent.com/dddinmx/MangaDock-extensions/main/aidoku/index
 
 **包子漫画.app 1.4.6** 修复了详情页封面和书名空白。站点把封面放在 `amp-img` 和 `property="og:image"` 上，旧版只认 `name="og:image"`，匹配失败后会用空地址盖掉列表里已经有的封面和书名。
 
+**Aidoku 包子漫画.app v3** 使用同一套解析。刷新 [Aidoku 源列表](aidoku/index.json)即可更新，也可[下载 v3 安装包](https://raw.githubusercontent.com/dddinmx/MangaDock-extensions/main/aidoku/sources/zh.mangadockbaozimhapp-v3.aix)。
+
 ## 客户端兼容
 
 | 阅读器 | 适用范围 |

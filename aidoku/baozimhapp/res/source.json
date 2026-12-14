@@ -1,0 +1,24 @@
+{
+  "info": {
+    "id": "zh.mangadockbaozimhapp",
+    "name": "包子漫画.app",
+    "version": 3,
+    "url": "https://appcn.baozimh.com",
+    "contentRating": 0,
+    "languages": ["zh"]
+  },
+  "listings": [
+    {
+      "id": "popular",
+      "name": "热门"
+    },
+    {
+      "id": "latest",
+      "name": "最近更新"
+    }
+  ],
+  "config": {
+    "supportsTagSearch": false,
+    "maximumParallelRequests": 4
+  }
+}
