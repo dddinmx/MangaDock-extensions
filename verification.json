@@ -70,12 +70,12 @@
     {
       "name": "包子漫画.app",
       "module": "baozimhapp",
-      "file": "apk/tachiyomi-zh.mangadockbaozimhapp-v1.4.5.apk",
-      "bytes": 20981,
-      "sha256": "01fc6079f3a1d5248b7af6e3bdea75464e9e4e50ca2d17a3fd2583fba4864e6f",
+      "file": "apk/tachiyomi-zh.mangadockbaozimhapp-v1.4.6.apk",
+      "bytes": 25053,
+      "sha256": "f19f96541ad0d3f288071b25bce8f235d76955b87f7c3513d17e248cc2f19c0b",
       "certificate_sha256": "8a99f8d1fd6e888c79cd9eec6371e46c82676404148f54a915c779761576ff48",
       "source_id": "8960219712623152374",
-      "defined_classes": 5,
+      "defined_classes": 6,
       "signature_verified": true,
       "live_page_parser_verified": true
     },
