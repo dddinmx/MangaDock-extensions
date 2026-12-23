@@ -34,9 +34,9 @@
 		{
 			"id": "zh.mangadockfanqie",
 			"name": "番茄漫画",
-			"version": 1,
-			"iconURL": "icons/zh.mangadockfanqie-v1.png",
-			"downloadURL": "sources/zh.mangadockfanqie-v1.aix",
+			"version": 2,
+			"iconURL": "icons/zh.mangadockfanqie-v2.png",
+			"downloadURL": "sources/zh.mangadockfanqie-v2.aix",
 			"languages": [
 				"zh"
 			],

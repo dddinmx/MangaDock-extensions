@@ -82,23 +82,18 @@
     {
       "name": "番茄漫画",
       "module": "fanqie",
-      "file": "apk/tachiyomi-zh.mangadockfanqie-v1.4.2.apk",
-      "bytes": 80125,
-      "sha256": "65da692c2925620c1aa7d4443f6d646405f63b8fe40825954089d9f293dd7316",
-      "certificate_sha256": "a3c69d1795e63b044b67c01197d9551cfc5ad5f6d46c496598cea4a8e1c3255f",
+      "file": "apk/tachiyomi-zh.mangadockfanqie-v1.4.3.apk",
+      "bytes": 37337,
+      "sha256": "89a9cc211af3d5ab23139017ac15c409a6f3895a8375e1c8995afc4e8cdb9746",
+      "certificate_sha256": "231d5de6fe357e185fe01a6336053f28350ba31019f11a295f6f60a20e09e6db",
       "source_id": "7793459122584111744",
-      "defined_classes": 79,
+      "defined_classes": 7,
       "signature_verified": true,
       "live_page_parser_verified": true,
-      "protection": {
-        "obfuscated_classes": 78,
-        "protocol_literals_encrypted": true,
-        "original_source_filenames_removed": true,
-        "host_contract_verified": true,
-        "system_cipher_provider_required": false,
-        "compiler_generated_dex": true,
-        "source_and_mapping_in_apk": false,
-        "dex_checksums_verified": true
+      "live_verification": {
+        "mode": "JVM integration (Mac) using extension API 1.4 host stubs; register -> search p1/p2 -> detail -> chapters -> pages -> image AES-256-GCM decrypt -> popular, ALL OK",
+        "search_queries": 3,
+        "sampled_page_images_decoded": 1
       }
     }
   ],

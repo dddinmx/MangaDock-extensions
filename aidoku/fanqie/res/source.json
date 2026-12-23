@@ -1,0 +1,20 @@
+{
+  "info": {
+    "id": "zh.mangadockfanqie",
+    "name": "番茄漫画",
+    "version": 2,
+    "url": "https://fanqienovel.com",
+    "contentRating": 0,
+    "languages": ["zh"]
+  },
+  "listings": [
+    {
+      "id": "popular",
+      "name": "热门"
+    }
+  ],
+  "config": {
+    "supportsTagSearch": false,
+    "maximumParallelRequests": 4
+  }
+}
