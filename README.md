@@ -38,20 +38,6 @@ https://raw.githubusercontent.com/dddinmx/MangaDock-extensions/main/aidoku/index
 | 番茄漫画 | [fanqienovel.com](https://fanqienovel.com) | 1.4.3 | [下载](https://raw.githubusercontent.com/dddinmx/MangaDock-extensions/main/apk/tachiyomi-zh.mangadockfanqie-v1.4.3.apk) | 国内网络 |
 <!-- sources:end -->
 
-**番茄漫画 APK 1.4.3** 已重写签名协议（真注册设备身份 + Argus/Ladon 现签，空响应自动换 host/轮换身份），修复旧版搜不到的问题，沿用原包名和源 ID。这一版使用新签名。如果 Tachimanga 提示签名不同或无法覆盖，移除旧扩展后从仓库安装 1.4.3。Mihon／Android 需要先卸载旧扩展 APK，再安装新版。
-
-**卡拉漫画 APK 1.4.2** 已同步修复关键词搜索、分页和章节图片，沿用原包名和源 ID。这一版使用新签名。如果 Tachimanga 提示签名不同或无法覆盖，移除旧扩展后从仓库安装 1.4.2。Mihon／Android 需要先卸载旧扩展 APK，再安装新版。
-
-**Aidoku 卡拉漫画 v3** 已切换到 [kalamhw.com](https://www.kalamhw.com)，并修复关键词搜索、分页和章节解析。刷新 [Aidoku 源列表](aidoku/index.json)即可更新，也可[下载 v3 安装包](https://raw.githubusercontent.com/dddinmx/MangaDock-extensions/main/aidoku/sources/zh.mangadockkalamanhua-v3.aix)。
-
-> 包子漫画.app 走的是官方 App 接口（`/baozimhapp/*`），与包子漫画.org 的网页解析是两个独立源，包名与数据互不相通，可以同时安装。
-
-**包子漫画.app 1.4.6** 修复了详情页封面和书名空白。站点把封面放在 `amp-img` 和 `property="og:image"` 上，旧版只认 `name="og:image"`，匹配失败后会用空地址盖掉列表里已经有的封面和书名。
-
-**Aidoku 包子漫画.app v3** 使用同一套解析。刷新 [Aidoku 源列表](aidoku/index.json)即可更新，也可[下载 v3 安装包](https://raw.githubusercontent.com/dddinmx/MangaDock-extensions/main/aidoku/sources/zh.mangadockbaozimhapp-v3.aix)。
-
-**Aidoku 包子漫画.org v2** 修复了详情页封面空白。旧版用选择器 `og:image` 找封面，冒号会被当成伪类，匹配失败后详情页只剩灰块。作品名和章节不受影响。刷新 [Aidoku 源列表](aidoku/index.json)即可更新，也可[下载 v2 安装包](https://raw.githubusercontent.com/dddinmx/MangaDock-extensions/main/aidoku/sources/zh.mangadockbaozimhorg-v2.aix)。
-
 ## 客户端兼容
 
 | 阅读器 | 适用范围 |
